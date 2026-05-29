@@ -1,0 +1,6 @@
+NIM,Nama,Tugas,UTS,UAS,Akhir,Grade
+101,Aero_Rodi,85,80,90,85.5,A
+102,Teddy_Kurniawan,75,70,80,75.5,B
+103,Budi_Santoso,60,55,50,54.5,D
+
+Rata-rata: 71.8333

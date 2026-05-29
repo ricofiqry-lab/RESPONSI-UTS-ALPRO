@@ -1,0 +1,3 @@
+101 Aero_Rodi 85 80 90
+102 Teddy_Kurniawan 75 70 80
+103 Budi_Santoso 60 55 50
